@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PARFUM — Catálogo de Lujo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/catalog.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="header-left">
+        <span class="header-tagline">Maison de Parfum</span>
+      </div>
+      <div class="header-logo">
+        <h1>PARFUM DIVINE</h1>
+        <span class="logo-sub">— Collection —</span>
+      </div>
+      <div class="header-right">
+        <a href="/admin" class="admin-link">Administrar</a>
+      </div>
+    </div>
+    <div class="header-bar"></div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Nueva Temporada</p>
+      <h2 class="hero-title">El Arte<br><em>del Perfume</em></h2>
+      <p class="hero-sub">Fragancias de autor para quienes aprecian lo extraordinario</p>
+    </div>
+    <div class="hero-decoration">
+      <div class="deco-circle deco-1"></div>
+      <div class="deco-circle deco-2"></div>
+      <div class="deco-line"></div>
+    </div>
+  </section>
+
+  <!-- CONTROLS -->
+  <section class="controls">
+    <div class="controls-inner">
+      <div class="search-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input type="text" id="searchInput" placeholder="Buscar fragancia…" class="search-input">
+      </div>
+      <div class="sort-wrap">
+        <select id="sortSelect" class="sort-select">
+          <option value="">Ordenar por</option>
+          <option value="name">Nombre A–Z</option>
+          <option value="price_asc">Precio: menor a mayor</option>
+          <option value="price_desc">Precio: mayor a menor</option>
+        </select>
+      </div>
+    </div>
+    <div class="results-count"><span id="resultsCount">0</span> fragancias</div>
+  </section>
+
+  <!-- GRID -->
+  <main class="catalog-main">
+    <div class="perfume-grid" id="perfumeGrid">
+      <div class="loading-state">
+        <div class="loading-orb"></div>
+        <p>Cargando colección…</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 PARFUM DIVINE — Todos los derechos reservados</p>
+  </footer>
+
+  <script src="/js/catalog.js"></script>
+</body>
+</html>

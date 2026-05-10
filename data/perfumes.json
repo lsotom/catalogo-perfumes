@@ -1,0 +1,64 @@
+{
+  "perfumes": [
+    {
+      "id": "a1b2c3d4-0001-0001-0001-000000000001",
+      "name": "Oud Mystique",
+      "price": 185,
+      "stock": 12,
+      "description": "Una fragancia profunda y envolvente que evoca los bazares de Oriente. El oud marroquí más puro se funde con ámbar dorado y resinas antiguas, creando una estela que perdura horas en la piel.",
+      "notes": "Nota abierta: Madera de oud, Ámbar, Sándalo | Corazón: Rosa de Damasco, Incienso | Salida: Bergamota, Cardamomo",
+      "image": "/images/sample1.jpg",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "a1b2c3d4-0002-0002-0002-000000000002",
+      "name": "Blanc Lumière",
+      "price": 132,
+      "stock": 8,
+      "description": "La pureza hecha fragancia. Un homenaje a los jardines de Grasse con flores blancas recogidas al amanecer. Ligero como seda, luminoso como una mañana de verano en la Riviera.",
+      "notes": "Nota abierta: Almizcle blanco, Cedro | Corazón: Jazmín, Gardenia, Magnolia | Salida: Pera, Neroli, Bergamota",
+      "image": "/images/sample2.jpg",
+      "createdAt": "2024-01-02T00:00:00.000Z"
+    },
+    {
+      "id": "a1b2c3d4-0003-0003-0003-000000000003",
+      "name": "Noche de Rosas",
+      "price": 98,
+      "stock": 20,
+      "description": "Romance destilado en una botella. La rosa turca más selecta danza con patchouli oscuro y vainilla de Madagascar, creando una sinfonía íntima perfecta para las noches especiales.",
+      "notes": "Nota abierta: Vainilla, Patchouli, Almizcle | Corazón: Rosa turca, Peonía | Salida: Frambuesa, Lichi, Bergamota",
+      "image": "/images/sample3.jpg",
+      "createdAt": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "id": "a1b2c3d4-0004-0004-0004-000000000004",
+      "name": "Selva Boreal",
+      "price": 115,
+      "stock": 5,
+      "description": "La esencia de un bosque primigenio después de la lluvia. Vetiver haitiano, musgo de roble y pino siberiano se unen en una composición fresca y terrenal que evoca libertad y naturaleza salvaje.",
+      "notes": "Nota abierta: Vetiver, Musgo de roble, Madera de cedro | Corazón: Pino, Hierba fresca | Salida: Menta, Eucalipto",
+      "image": "/images/sample4.jpg",
+      "createdAt": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "id": "a1b2c3d4-0005-0005-0005-000000000005",
+      "name": "Ambre Soleil",
+      "price": 210,
+      "stock": 3,
+      "description": "Un lujo absoluto. El ámbar gris más raro del mundo, capturado en los mares australes, se combina con benjuí de Sumatra y labdano para crear una fragancia única de calidez infinita.",
+      "notes": "Nota abierta: Ámbar gris, Labdano, Benjuí | Corazón: Ylang-ylang, Jazmín absoluto | Salida: Mandarina siciliana, Pimienta rosa",
+      "image": "/images/sample5.jpg",
+      "createdAt": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "id": "a1b2c3d4-0006-0006-0006-000000000006",
+      "name": "Citrus Marine",
+      "price": 78,
+      "stock": 30,
+      "description": "La frescura del Mediterráneo en cada spray. Notas marinas y cítricas capturan la esencia de navegar por aguas azules bajo el sol de agosto. Fresco, dinámico e irresistible.",
+      "notes": "Nota abierta: Almizcle marino, Madera de driftwood | Corazón: Sal marina, Brisa de mar | Salida: Limón siciliano, Pomelo, Lima",
+      "image": "/images/sample6.jpg",
+      "createdAt": "2024-01-06T00:00:00.000Z"
+    }
+  ]
+}
